@@ -30,7 +30,7 @@ public record CurioEquipmentSlot(String curioType) implements EntityEquipmentSlo
 
         @Override
         public Iterator<ItemStack> iterator() {
-            return IntStream.rangeClosed(0, handler.getSlots()).mapToObj(handler::getStackInSlot).iterator();
+            return IntStream.range(0, handler.getSlots()).mapToObj(handler::getStackInSlot).iterator();
         }
 
     }
